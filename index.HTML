@@ -227,4 +227,330 @@ footer{position:relative;z-index:1;background:var(--ink);color:#fff;text-align:c
 <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
 <symbol id="cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></symbol>
 <symbol id="rocket" viewBox="0 0 24 24"><path d="M12 3c4 2 6 6 5 11l-3 3h-4l-3-3c-1-5 1-9 5-11zM9 17l-3 4M15 17l3 4M12 9h.01"/></symbol>
-<symbol id="star" viewBox="0 0 24 24"><path d="M12 3l2.8 6 6.2.6-4.8 4.2L17.8 20 12 16.
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 3l2.8 6 6.2.6-4.8 4.2L17.8 20 12 16.6 6.2 20l1.6-6.2L3 9.6 9.2 9z"/></symbol>
+<symbol id="medal" viewBox="0 0 24 24"><circle cx="12" cy="15" r="5"/><path d="M8 3l4 7 4-7"/></symbol>
+<symbol id="pencil" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/></symbol>
+<symbol id="popcorn" viewBox="0 0 24 24"><path d="M6 10h12l-1.5 10h-9zM6 10a3 3 0 0 1 3-4 3 3 0 0 1 6 0 3 3 0 0 1 3 4M10 10l.5 10M14 10l-.5 10"/></symbol>
+<symbol id="shelf" viewBox="0 0 24 24"><path d="M3 20h18M5 20V6h4v14M10 20V9h4v11M15 20V4h4v16"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12l5 5 10-10"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5"/></symbol>
+</defs></svg>
+
+<div id="boot">
+  <div class="bt">SUPER HIBA BROS.</div>
+  <div class="trk" id="trk">
+    <div class="bq" style="left:22%" data-sp="qb" data-px="6"></div>
+    <div class="bq" style="left:46%" data-sp="qb" data-px="6"></div>
+    <div class="bq" style="left:70%" data-sp="qb" data-px="6"></div>
+    <div id="bm" class="run" data-sp="mario" data-px="5"></div>
+    <div class="bp"></div><div class="g"></div>
+  </div>
+  <div class="wbar" id="bbar"><b></b></div>
+  <div class="px" id="btip" style="font-size:.6rem">MENGUMPULKAN KOIN 0%</div>
+  <div id="lives" class="px"><span>WORLD 1-1</span><div data-sp="mario" data-px="6"></div><span>x 3</span></div>
+</div>
+<div id="intro">
+  <div class="t" id="title"></div>
+  <div data-sp="mario" data-px="10"></div>
+  <p>Portofolio Hibatullah Persada Dirgantara</p>
+  <button class="btn y" id="enter"><i data-i="play"></i> PRESS START</button>
+  <p class="px blink" style="font-size:.6rem">1 PLAYER GAME</p>
+</div>
+
+<div id="fx"></div>
+<div id="prog"></div>
+<div id="run" data-sp="mario" data-px="3"></div>
+
+<header id="hud">
+  <div><span>HIBA</span><b id="score">000000</b></div>
+  <div class="co"><span data-sp="coin" data-px="2"></span><b id="coins">x00</b></div>
+  <div class="hl"><span>WORLD</span><b id="world">1-1</b></div>
+  <div class="hl"><span>TIME</span><b id="time">400</b></div>
+  <ul id="menu">
+    <li><a href="#home">Start</a></li><li><a href="#profil">Profil</a></li><li><a href="#hobi">Hobi</a></li><li><a href="#galeri">Galeri</a></li><li><a href="#achievement">Achievement</a></li><li><a href="#goals">Cita-cita</a></li><li><a href="#kontak">Kontak</a></li>
+    <li><button id="theme" aria-label="Ganti tema siang atau malam"></button></li>
+  </ul>
+  <button id="burger" aria-label="Buka menu"><i data-i="menu"></i></button>
+</header>
+
+<section class="band" id="home" data-w="1-1">
+  <div>
+    <p class="hi">Halo, Player! Aku</p>
+    <h1>Hibatullah <em>Persada</em> Dirgantara</h1>
+    <div class="tags"><span>Dipanggil Hiba</span><span>Santri</span><span>Level: Kelas 9 Umar</span></div>
+    <p class="lead">Aku suka membaca buku, bermain game, dan menonton film. Lompat ke portofolioku, tabrak blok ? untuk kumpulkan koin!</p>
+    <a href="#kontak" class="btn"><i data-i="mail"></i> HUBUNGI AKU</a>
+    <a href="#achievement" class="btn y"><i data-i="trophy"></i> ACHIEVEMENT</a>
+  </div>
+  <div class="stage" id="stage">
+    <div class="qb" style="left:8%;top:60px" data-sp="qb" data-px="8"></div>
+    <div class="qb" style="left:30%;top:20px;animation-delay:-.8s" data-sp="qb" data-px="8"></div>
+    <div class="qb" style="left:52%;top:70px;animation-delay:-1.6s" data-sp="qb" data-px="8"></div>
+    <div class="cube" id="cube" title="Klik aku!"><b>?</b><b>?</b><b>?</b><b>?</b><b>?</b><b>?</b></div>
+    <div class="pipe"></div>
+    <div id="gm" data-sp="goomba" data-px="5" title="Injak aku!"></div>
+    <div id="hero" data-sp="mario" data-px="12" title="Klik untuk lompat"></div>
+    <div class="gnd"></div>
+  </div>
+</section>
+
+<div class="tick"><div>
+  <span><i data-i="book"></i> MEMBACA BUKU</span><span data-sp="coin" data-px="2"></span><span><i data-i="game"></i> MAIN GAME</span><span data-sp="coin" data-px="2"></span><span><i data-i="film"></i> NONTON FILM</span><span data-sp="coin" data-px="2"></span>
+  <span><i data-i="book"></i> MEMBACA BUKU</span><span data-sp="coin" data-px="2"></span><span><i data-i="game"></i> MAIN GAME</span><span data-sp="coin" data-px="2"></span><span><i data-i="film"></i> NONTON FILM</span><span data-sp="coin" data-px="2"></span>
+</div></div>
+
+<section class="band" id="profil" data-w="1-2"><div class="in">
+  <span class="wl">WORLD 1-2</span>
+  <h2>Profil Player</h2>
+  <p class="sub">Kartu identitas petualang</p>
+  <div class="about">
+    <div class="mini rv"><div class="bubble">Halo, aku Hiba! Senang bertemu denganmu!</div><div data-sp="mario" data-px="13"></div></div>
+    <div class="col">
+      <div class="box rv"><h3>DATA DIRI</h3><dl>
+        <dt>Nama</dt><dd>Hibatullah Persada Dirgantara</dd>
+        <dt>Panggilan</dt><dd>Hiba</dd>
+        <dt>Kelas</dt><dd>Kelas 9 Umar</dd>
+        <dt>Sekolah</dt><dd>SMPIT Assyifa Boarding School</dd>
+        <dt>Hobi</dt><dd>Baca buku, game, nonton film</dd></dl></div>
+      <div class="box rv"><h3>TENTANG AKU</h3><p>Aku Hiba, santri yang gemar mencari cerita seru, entah dari halaman buku, layar game, atau film. Seperti petualangan melewati level demi level, aku ingin terus belajar dan naik level setiap hari.</p></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="box stat rv"><i data-i="book"></i><b data-n="20">0</b><span>Buku dibaca</span></div>
+    <div class="box stat rv"><i data-i="game"></i><b data-n="15">0</b><span>Game tamat</span></div>
+    <div class="box stat rv"><i data-i="film"></i><b data-n="50">0</b><span>Film ditonton</span></div>
+    <div class="box stat rv"><i data-i="flag"></i><b data-n="9">0</b><span>Level kelas</span></div>
+  </div>
+</div></section>
+<div class="gnd"></div>
+
+<section class="band ug" id="hobi" data-w="1-3"><div class="in">
+  <span class="wl">WORLD 1-3 : BAWAH TANAH</span>
+  <h2>Hobi</h2>
+  <p class="sub">Masuk pipa, pilih hobi, lihat kata Hiba</p>
+  <div class="mini guide"><div class="bubble" id="say">Pilih salah satu hobiku!</div><div data-sp="mario" data-px="9"></div></div>
+  <div class="grid">
+    <div class="box card rv" tabindex="0" data-say="Membaca itu seperti menemukan power-up baru buat otak!"><div class="ico"><i data-i="book"></i></div><h3>Membaca Buku</h3><p>Menambah ilmu dan imajinasi lewat cerita dari berbagai dunia.</p></div>
+    <div class="box card rv" tabindex="0" data-say="Game itu seru! Ayo selesaikan semua level!"><div class="ico"><i data-i="game"></i></div><h3>Main Game</h3><p>Menjelajah dunia baru, menyusun strategi, dan mengejar skor tertinggi.</p></div>
+    <div class="box card rv" tabindex="0" data-say="Nonton film bareng itu paling asyik, siapkan popcorn!"><div class="ico"><i data-i="film"></i></div><h3>Nonton Film</h3><p>Menikmati kisah, aksi, dan pesan dari berbagai genre film.</p></div>
+  </div>
+  <h2 style="margin-top:80px">Power Meter</h2>
+  <p class="sub">Seberapa aku menikmati tiap hobi</p>
+  <div class="box" style="max-width:700px;margin:auto" id="skills">
+    <div class="skill"><div><span><i data-i="game"></i> Game</span><span class="pct">0%</span></div><div class="bar"><b data-w="95"></b></div></div>
+    <div class="skill"><div><span><i data-i="film"></i> Nonton Film</span><span class="pct">0%</span></div><div class="bar"><b data-w="90"></b></div></div>
+    <div class="skill"><div><span><i data-i="book"></i> Membaca Buku</span><span class="pct">0%</span></div><div class="bar"><b data-w="85"></b></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="galeri" data-w="2-1"><div class="in">
+  <span class="wl">WORLD 2-1</span>
+  <h2>Galeri</h2>
+  <p class="sub">Ketuk kotak untuk melihat lebih besar</p>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="band" id="achievement" data-w="2-2"><div class="in">
+  <span class="wl">WORLD 2-2</span>
+  <h2>Achievement</h2>
+  <p class="sub">Ketuk yang terkunci untuk mencoba membukanya</p>
+  <div class="achs" id="achs"></div>
+</div></section>
+
+<section class="band" id="goals" data-w="3-1"><div class="in">
+  <span class="wl">WORLD 3-1</span>
+  <h2>Cita-cita</h2>
+  <p class="sub">Misi utama menuju level terakhir</p>
+  <div class="goalwrap">
+    <div class="goals">
+      <div class="box goal rv"><div class="ico"><i data-i="cap"></i></div><div><h3>Lulus Terbaik</h3><p>Menyelesaikan kelas 9 dengan nilai bagus dan sikap yang baik.</p></div></div>
+      <div class="box goal rv"><div class="ico"><i data-i="book"></i></div><div><h3>Rajin Membaca</h3><p>Menamatkan lebih banyak buku dan membagikan ilmunya ke teman.</p></div></div>
+      <div class="box goal rv"><div class="ico"><i data-i="rocket"></i></div><div><h3>Masa Depan Cerah</h3><p>Menjadi orang berilmu yang bermanfaat bagi keluarga dan sesama.</p></div></div>
+    </div>
+    <div class="mini"><div data-sp="star" data-px="14"></div></div>
+  </div>
+</div></section>
+
+<section class="band contact" id="kontak" data-w="8-4"><div class="in">
+  <span class="wl">WORLD 8-4 : KASTIL AKHIR</span>
+  <h2>Kontak</h2>
+  <p class="sub">Ayo berteman, kirim pesan kapan saja</p>
+  <div class="grid">
+    <a class="box card rv" href="https://instagram.com/hiba.contoh" target="_blank" rel="noopener"><div class="ico"><i data-i="camera"></i></div><h3>Instagram</h3><b>@hiba.contoh</b></a>
+    <a class="box card rv" href="https://www.tiktok.com/@hiba_contoh" target="_blank" rel="noopener"><div class="ico"><i data-i="music"></i></div><h3>TikTok</h3><b>@hiba_contoh</b></a>
+    <a class="box card rv" href="mailto:hiba.contoh@email.com"><div class="ico"><i data-i="mail"></i></div><h3>Email</h3><b>hiba.contoh@email.com</b></a>
+  </div>
+  <div class="fl" id="fl">
+    <div id="clear">COURSE CLEAR!</div>
+    <div class="pole"></div><div class="flag"></div>
+    <div id="fm" data-sp="mario" data-px="8"></div>
+    <div class="castle" data-sp="castle" data-px="6"></div>
+  </div>
+</div></section>
+<div class="gnd"></div>
+<footer>© 2026 Hibatullah Persada Dirgantara<br>Tema terinspirasi game platformer klasik. Font: Google Fonts.</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Detail galeri">
+  <div class="lbbox">
+    <button class="lbx" id="lbx" aria-label="Tutup"><i data-i="x"></i></button>
+    <button class="lbn p" id="lbp" aria-label="Sebelumnya"><i data-i="prev"></i></button>
+    <button class="lbn n" id="lbn" aria-label="Berikutnya"><i data-i="next"></i></button>
+    <div class="lbimg" id="lbimg"></div>
+  </div>
+</div>
+<div id="wipe" aria-hidden="true"><div id="iris"></div><div id="wc"><div class="wn" id="wn"></div><div class="wr"><div class="wm" data-sp="mario" data-px="7"></div><div class="spin" data-sp="coin" data-px="6"></div></div><div class="wt" id="wlab"></div><div class="wbar w"><b></b></div><div class="wt blink" style="font-size:.5rem">MEMUAT...</div></div></div>
+<div id="toast"></div>
+<button id="top" aria-label="Kembali ke atas"><i data-i="up"></i></button>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ic=n=>'<svg class="i"><use href="#'+n+'"/></svg>';
+const rI=r=>r.querySelectorAll('i[data-i]').forEach(e=>{e.outerHTML=ic(e.dataset.i)});
+const PAL={r:'#e52521',b:'#6b3a14',s:'#ffb778',u:'#2038ec',y:'#fbd000',o:'#c84c0c',w:'#fff',k:'#181830',d:'#8b4513',t:'#f3c88a',g:'#9a9a9a',n:'#43b047',e:'#8b6a14'};
+const SP={
+mario:['....rrrrr...','...rrrrrrrrr','...bbbssbs..','..bsbsssbsss','..bsbbssbsss','..bbsssssbbb','....sssssss.','...rrurrr...','..rrrurrurrr','.rrrruuuurrr','.ssruyuuyuss','.sssuuuuuuss','..suuuuuuus.','...uuu.uuu..','..bbb...bbb.','.bbbb...bbbb'],
+goomba:['....dddd....','..dddddddd..','.dddddddddd.','.dwwkddkwwd.','ddwkkddkkwdd','dddddddddddd','..tttttttt..','...tttttt...','.kkkk..kkkk.','kkkkk..kkkkk'],
+coin:['..oooo..','.oyyyyo.','oyyooyyo','oyyooyyo','oyyooyyo','oyyooyyo','.oyyyyo.','..oooo..'],
+qb:['oooooooo','oyyyyyyo','oyywwyyo','oywyywyo','oyyyywyo','oyyywyyo','oyyyyyyo','oyyywyyo','oooooooo'],
+star:['.....yy.....','....yyyy....','....yyyy....','yyyyyyyyyyyy','.yyyyyyyyyy.','..yykyykyy..','...yykkyy...','..yyyyyyyy..','.yyyy..yyyy.','yyy......yyy'],
+castle:['..o..oo..o..','..oooooooo..','..oooooooo..','.oooooooooo.','.oookooookoo','.oooooooooo.','.ooookkookoo','.oooookkoooo','.ooooookoooo','.oooookkoooo']
+};
+function sprite(n,px,ov){const m=SP[n],w=m[0].length,h=m.length,P=Object.assign({},PAL,ov||{});let r='';
+ m.forEach((row,y)=>[...row].forEach((c,x)=>{if(c!=='.')r+='<rect x="'+x+'" y="'+y+'" width="1.03" height="1.03" fill="'+P[c]+'"/>'}));
+ return '<svg class="sp" viewBox="0 0 '+w+' '+h+'" width="'+w*px+'" height="'+h*px+'" aria-hidden="true">'+r+'</svg>'}
+const rS=r=>r.querySelectorAll('[data-sp]').forEach(e=>e.innerHTML=sprite(e.dataset.sp,+e.dataset.px));
+rI(document);rS(document);
+const cols=['#e52521','#fbd000','#43b047','#2038ec','#fff'];
+$('#title').innerHTML=[...'SUPER HIBA BROS.'].map((c,i)=>'<span style="color:'+cols[i%5]+';animation-delay:'+(i*.08)+'s">'+(c===' '?'&nbsp;&nbsp;':c)+'</span>').join('');
+const fx=$('#fx');
+for(let i=0;i<30;i++){const s=document.createElement('div');s.className='st';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*80+'%';s.style.animationDelay=(-Math.random()*3)+'s';fx.appendChild(s)}
+for(let i=0;i<5;i++){const c=document.createElement('div');c.className='cl';c.style.top=(6+i*17)+'%';c.style.animationDuration=(70+i*25)+'s';c.style.animationDelay=(-i*30)+'s';
+ c.innerHTML='<svg class="sp" width="'+(110+i*20)+'" viewBox="0 0 16 8" height="'+(55+i*10)+'"><g fill="#fff" stroke="#181830" stroke-width=".3"><rect x="1" y="4" width="14" height="3"/><rect x="3" y="2" width="4" height="3"/><rect x="7" y="1" width="5" height="4"/></g></svg>';fx.appendChild(c)}
+let score=0,coins=0;
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2200)};
+function add(n,x,y){score+=n;$('#score').textContent=String(score).padStart(6,'0');
+ if(x!=null){const e=document.createElement('div');e.className='sc';e.textContent=n;e.style.left=x+'px';e.style.top=y+'px';document.body.appendChild(e);
+  requestAnimationFrame(()=>{e.style.transform='translateY(-60px)';e.style.opacity='0'});setTimeout(()=>e.remove(),900)}}
+function coin(x,y){coins++;if(coins>=100){coins=0;toast('1-UP! NYAWA BARU!')}$('#coins').textContent='x'+String(coins).padStart(2,'0');
+ const c=document.createElement('div');c.className='coinfx';c.innerHTML=sprite('coin',4);c.style.left=x+'px';c.style.top=y+'px';document.body.appendChild(c);setTimeout(()=>c.remove(),800);add(200,x+30,y-20)}
+function burst(x,y,n=40){for(let i=0;i<n;i++){const p=document.createElement('div');const col=cols[i%5];
+ p.style.cssText='position:fixed;z-index:130;pointer-events:none;width:10px;height:10px;background:'+col+';border:2px solid #181830;left:'+x+'px;top:'+y+'px';document.body.appendChild(p);
+ const a=Math.random()*6.28,d=80+Math.random()*220;
+ p.animate([{transform:'translate(0,0)',opacity:1},{transform:'translate('+Math.cos(a)*d+'px,'+(Math.sin(a)*d+160)+'px) rotate(540deg)',opacity:0}],{duration:1100+Math.random()*600,easing:'cubic-bezier(.1,.7,.4,1)'}).onfinish=()=>p.remove()}}
+let tm=400;setInterval(()=>{tm=tm<=0?400:tm-1;$('#time').textContent=tm},1000);
+$('#enter').onclick=()=>{const r=$('#enter').getBoundingClientRect();burst(r.left+r.width/2,r.top,50);add(1000);warp('home',()=>{$('#intro').style.display='none';scrollTo(0,0)})};
+const hero=$('#hero');
+function jump(){if(hero.classList.contains('jump'))return;hero.classList.add('jump');setTimeout(()=>hero.classList.remove('jump'),700)}
+hero.onclick=jump;
+addEventListener('keydown',e=>{if(e.code==='Space'&&!$('#lb').classList.contains('open')&&!/INPUT|BUTTON|A/.test(document.activeElement.tagName)){e.preventDefault();jump()}});
+$$('.qb').forEach(q=>q.addEventListener('click',()=>{const r=q.getBoundingClientRect();jump();
+ q.classList.add('bump');q.innerHTML=sprite('qb',8,{y:'#b8844a',w:'#b8844a',o:'#6b3a14'});
+ setTimeout(()=>{coin(r.left+r.width/2-16,r.top-30)},180);
+ setTimeout(()=>{q.classList.remove('bump');q.innerHTML=sprite('qb',8)},700)}));
+const gm=$('#gm');
+gm.onclick=()=>{if(gm.classList.contains('dead'))return;const r=gm.getBoundingClientRect();gm.classList.add('dead');add(100,r.left,r.top);burst(r.left+25,r.top+20,14);
+ setTimeout(()=>gm.classList.remove('dead'),2200)};
+const links=$('#menu');
+$('#burger').onclick=()=>links.classList.toggle('open');
+$$('#menu a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const root=document.documentElement,tb=$('#theme');
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+const syncT=()=>tb.innerHTML=ic(isDark()?'sun':'moon');syncT();
+tb.onclick=()=>{root.dataset.theme=isDark()?'light':'dark';syncT();toast(isDark()?'MODE MALAM':'MODE SIANG')};
+const run=$('#run'),prog=$('#prog'),tp=$('#top'),secs=$$('section.band'),navA=$$('#menu a');let lastY=0,wt;
+addEventListener('scroll',()=>{
+ const max=document.documentElement.scrollHeight-innerHeight,p=max>0?scrollY/max:0;
+ run.style.left=Math.min(p*(innerWidth-40),innerWidth-40)+'px';prog.style.width=p*100+'%';
+ run.classList.add('walk');run.classList.toggle('back',scrollY<lastY);lastY=scrollY;clearTimeout(wt);wt=setTimeout(()=>run.classList.remove('walk'),150);
+ tp.classList.toggle('show',scrollY>400);
+ let cur=secs[0];secs.forEach(s=>{if(scrollY>=s.offsetTop-200)cur=s});
+ navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur.id));
+ if($('#world').textContent!==cur.dataset.w)$('#world').textContent=cur.dataset.w;
+},{passive:true});
+tp.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in2'),(e.target.dataset.d||0)*1);rio.unobserve(e.target)}}),{threshold:.15});
+$$('.rv').forEach((e,i)=>{e.style.transitionDelay=(i%4)*90+'ms';rio.observe(e)});
+const say=$('#say');
+$$('#hobi .card').forEach(c=>{const f=()=>say.textContent=c.dataset.say;['mouseenter','focus','click'].forEach(e=>c.addEventListener(e,f))});
+$$('#hobi .card').forEach(c=>c.addEventListener('click',e=>coin(e.clientX-16,e.clientY-30)));
+const skills=$$('.skill');
+function runBar(sk,d){const b=sk.querySelector('b'),p=sk.querySelector('.pct'),to=+b.dataset.w,t0=performance.now()+d;cancelAnimationFrame(sk._r);
+ const s=t=>{const k=Math.min(Math.max((t-t0)/1300,0),1),e=1-Math.pow(1-k,3);b.style.width=to*e+'%';p.textContent=Math.round(to*e)+'%';if(k<1)sk._r=requestAnimationFrame(s)};sk._r=requestAnimationFrame(s)}
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)skills.forEach((s,i)=>runBar(s,i*180));else skills.forEach(s=>{cancelAnimationFrame(s._r);s.querySelector('b').style.width='0';s.querySelector('.pct').textContent='0%'})}),{threshold:.25}).observe($('#skills'));
+$$('[data-n]').forEach(n=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.disconnect();
+ const to=+n.dataset.n,t0=performance.now();const s=t=>{const k=Math.min((t-t0)/1300,1);n.textContent=Math.round(to*k);if(k<1)requestAnimationFrame(s)};requestAnimationFrame(s)}),{threshold:.5});io.observe(n)});
+// Galeri: 3 kartu tanpa deskripsi, pakai hiba.png, hiba1.png, hiba2.png
+const works=[
+ {src:'hiba.png',t:'Galeri 1'},
+ {src:'hiba1.png',t:'Galeri 2'},
+ {src:'hiba2.png',t:'Galeri 3'}];
+const gal=$('#gal'),lb=$('#lb');let cur=0;
+works.forEach((w,i)=>{const b=document.createElement('button');b.className='art rv';b.type='button';
+ b.innerHTML='<div class="ph"><img src="'+w.src+'" alt="'+w.t+'"></div>';
+ b.onclick=()=>openLb(i);gal.appendChild(b);rio.observe(b)});
+function openLb(i){cur=(i+works.length)%works.length;const w=works[cur];$('#lbimg').innerHTML='<img src="'+w.src+'" alt="'+w.t+'">';lb.classList.add('open')}
+const closeLb=()=>lb.classList.remove('open');
+$('#lbx').onclick=closeLb;$('#lbp').onclick=()=>openLb(cur-1);$('#lbn').onclick=()=>openLb(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')openLb(cur-1);if(e.key==='ArrowRight')openLb(cur+1)});
+const achs=[
+ {i:'book',t:'Kutu Buku',d:'Menamatkan 20 buku bacaan.',u:1},
+ {i:'game',t:'Gamer Sejati',d:'Menyelesaikan game favorit sampai tamat.',u:1},
+ {i:'film',t:'Kritikus Film',d:'Menonton 50 film dari berbagai genre.',u:1},
+ {i:'medal',t:'Juara Kelas',d:'Masuk 10 besar di kelas.',u:1},
+ {i:'pencil',t:'Penulis Muda',d:'Menulis ulasan buku atau film pertamaku.',u:0},
+ {i:'trophy',t:'Raja Level',d:'Lulus kelas 9 dengan hasil terbaik.',u:0}];
+const ac=$('#achs');
+achs.forEach(a=>{const d=document.createElement('div');d.className='box ach rv'+(a.u?'':' locked');
+ const draw=()=>{d.innerHTML='<div class="ico">'+ic(a.u?a.i:'lock')+'</div><div><h3>'+a.t+'</h3><p>'+a.d+'</p><small>'+(a.u?ic('check')+' TERBUKA':ic('lock')+' TERKUNCI')+'</small></div>'};draw();
+ d.onclick=()=>{if(a.u)return;d.classList.add('shake');setTimeout(()=>d.classList.remove('shake'),400);
+  if(a.i==='pencil'){a.u=1;d.classList.remove('locked');draw();const r=d.getBoundingClientRect();burst(r.left+60,r.top+40,40);add(5000,r.left,r.top);toast('ACHIEVEMENT TERBUKA!')}
+  else toast('BELUM BISA! TERUS BELAJAR!')};
+ ac.appendChild(d);rio.observe(d)});
+(function(){const bm=$('#bm'),trk=$('#trk'),bb=$('#bbar b'),tip=$('#btip'),qbs=$$('#trk .bq'),t0=performance.now(),D=2400;
+ const tips=['MENGUMPULKAN KOIN','MEMANASKAN PIPA','MENYIAPKAN PETUALANGAN','SIAP MELOMPAT'];
+ function pop(q){q.classList.add('hit');const c=document.createElement('div');c.className='bc';c.innerHTML=sprite('coin',4);c.style.left=q.offsetLeft+8+'px';trk.appendChild(c);setTimeout(()=>{q.classList.remove('hit');c.remove()},700)}
+ function step(n){const v=Math.min((n-t0)/D,1);bm.style.left=v*(trk.offsetWidth-124)+'px';bb.style.width=v*100+'%';tip.textContent=tips[Math.min(3,Math.floor(v*4))]+' '+Math.floor(v*100)+'%';
+  qbs.forEach(q=>{if(!q._d&&bm.offsetLeft+40>q.offsetLeft+10){q._d=1;pop(q)}});
+  if(v<1)return requestAnimationFrame(step);
+  bm.style.transition='left .4s,bottom .35s ease-out';bm.style.left=trk.offsetWidth-62+'px';bm.style.bottom='112px';bm.classList.remove('run');
+  setTimeout(()=>{bm.style.transition='bottom .6s ease-in';bm.style.bottom='30px'},550);
+  setTimeout(()=>{trk.style.display=bb.parentNode.style.display=tip.style.display='none';$('#lives').style.display='flex'},1300);
+  setTimeout(()=>$('#boot').classList.add('out'),2500)}
+ requestAnimationFrame(step)})();
+const WL={home:['1-1','START'],profil:['1-2','PROFIL PLAYER'],hobi:['1-3','HOBI'],galeri:['2-1','GALERI'],achievement:['2-2','ACHIEVEMENT'],goals:['3-1','CITA-CITA'],kontak:['8-4','KONTAK']};
+let busy=false;
+function warp(id,cb){const el=document.getElementById(id);if(!el||busy)return;busy=true;const w=WL[id]||['',''];
+ $('#wn').textContent='WORLD '+w[0];$('#wlab').textContent=w[1];
+ const wp=$('#wipe'),ir=$('#iris'),wc=$('#wc'),wb=$('.wbar.w');
+ wp.classList.add('on');ir.style.transition='none';ir.classList.remove('c');void ir.offsetWidth;ir.style.transition='';
+ requestAnimationFrame(()=>ir.classList.add('c'));
+ setTimeout(()=>{wc.classList.add('show');wb.classList.remove('go');void wb.offsetWidth;wb.classList.add('go')},650);
+ setTimeout(()=>{cb?cb():el.scrollIntoView({behavior:'instant',block:'start'});wc.classList.remove('show')},1600);
+ setTimeout(()=>ir.classList.remove('c'),1800);
+ setTimeout(()=>{wp.classList.remove('on');busy=false},2500)}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();links.classList.remove('open');warp(a.getAttribute('href').slice(1))});
+$('#cube').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();coin(r.left+r.width/2-16,r.top);burst(r.left+40,r.top+40,20)};
+const stage=$('#stage');
+$('#home').addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect();stage.style.setProperty('--ry',((e.clientX-(r.left+r.width/2))/innerWidth*22)+'deg');stage.style.setProperty('--rx',(-(e.clientY-(r.top+r.height/2))/innerHeight*14)+'deg')});
+$('#home').addEventListener('pointerleave',()=>{stage.style.setProperty('--rx','0deg');stage.style.setProperty('--ry','0deg')});
+$$('.card,.stat,.art,.ach,.goal').forEach(el=>{
+ el.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||!el.classList.contains('in2'))return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transitionDelay='0ms';el.style.transition='transform .08s';el.style.transform='perspective(700px) rotateX('+(-y*14)+'deg) rotateY('+(x*14)+'deg) translateY(-6px) scale(1.03)'});
+ el.addEventListener('pointerleave',()=>{el.style.transition='transform .4s';el.style.transform=''})});
+let lt=0;addEventListener('pointermove',e=>{const n=performance.now();if(n-lt<55||e.pointerType==='touch')return;lt=n;
+ const s=document.createElement('div');s.style.cssText='position:fixed;z-index:65;pointer-events:none;width:8px;height:8px;border:2px solid #181830;background:'+cols[Math.random()*4|0]+';left:'+e.clientX+'px;top:'+e.clientY+'px';document.body.appendChild(s);
+ s.animate([{transform:'scale(1)',opacity:1},{transform:'translateY(24px) scale(0)',opacity:0}],{duration:600}).onfinish=()=>s.remove()});
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('win');
+ setTimeout(()=>{const r=e.target.getBoundingClientRect();for(let k=0;k<4;k++)setTimeout(()=>burst(innerWidth*(.2+Math.random()*.6),innerHeight*.4,40),k*500);add(10000)},3600)}}),{threshold:.7}).observe($('#fl'));
+</script>
+</body>
+</html>
